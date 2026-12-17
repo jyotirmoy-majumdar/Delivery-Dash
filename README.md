@@ -19,7 +19,9 @@ The project focuses on implementing fundamental gameplay mechanics, player inter
 ## Screenshots
 
 **First Screenshot**
-![Delivery Scene](GamePlay/Screenshot(165).png)
+
+<img src="GamePlay/Screenshot(165).png" alt="Gameplay Screenshot" width="800">
+
 
 ## Controls
 
