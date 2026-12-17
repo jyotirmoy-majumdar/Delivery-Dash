@@ -18,9 +18,31 @@ The project focuses on implementing fundamental gameplay mechanics, player inter
 
 ## Screenshots
 
-**First Screenshot**
+**First Screenshot : A top down view of the editor**
 
 ![Gameplay Screenshot](GamePlay/Screenshot%20%28165%29.png)
+
+
+
+
+**Second Screenshot : A top down view of the gameplay**
+
+![Gameplay Screenshot](GamePlay/Screenshot%20%28166%29.png)
+
+
+
+
+**Third Screenshot : Another top down view of the gameplay**
+
+![Gameplay Screenshot](GamePlay/Screenshot%20%28167%29.png)
+
+
+
+
+**Fourth Screenshot : A top down view of the editor while prototyping the game**
+
+![Gameplay Screenshot](GamePlay/Screenshot%20%28172%29.png)
+
 
 
 ## Controls
